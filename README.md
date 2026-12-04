@@ -48,8 +48,8 @@ Projetos que conectem **tecnologia**, **produto**, **experiência do usuário**,
 ### Ferramentas
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,python,js,html,css,supabase,git,github,vscode,figma&theme=dark" />
-  <img src="https://skillicons.dev/icons?i=java,python,js,html,css,supabase,git,github,vscode,figma&theme=light" alt="Java, Python, JavaScript, HTML, CSS, Supabase, Git, GitHub, VS Code, Figma" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java%2Cpython%2Cjs%2Chtml%2Ccss%2Csupabase%2Cgit%2Cgithub%2Cvscode%2Cfigma&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=java%2Cpython%2Cjs%2Chtml%2Ccss%2Csupabase%2Cgit%2Cgithub%2Cvscode%2Cfigma&theme=light" alt="Java, Python, JavaScript, HTML, CSS, Supabase, Git, GitHub, VS Code, Figma" />
 </picture>
 
 <br />
