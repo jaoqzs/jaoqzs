@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="220" viewBox="0 0 800 220">
+  <style>
+    .t{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Inter","Helvetica Neue",Arial,sans-serif}
+  </style>
+  <text class="t" x="400" y="68" text-anchor="middle" font-size="15" font-weight="600" letter-spacing="2" fill="#30d158">ENGENHARIA DE COMPUTAÇÃO</text>
+  <text class="t" x="400" y="138" text-anchor="middle" font-size="64" font-weight="700" letter-spacing="-1.5" fill="#1d1d1f">Oi, eu sou o Neto.</text>
+  <text class="t" x="400" y="182" text-anchor="middle" font-size="21" font-weight="400" fill="#6e6e73">Tecnologia, produto e problemas reais. Direto de Manaus.</text>
+</svg>
